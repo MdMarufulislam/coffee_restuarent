@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Tailwind Navbar</title>
+  <!-- Load Tailwind CSS from CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Use Inter font -->
+  <link rel="stylesheet" href="./media/style.css">
+</head>
+
+<body class="">
+<div class="container mx-auto bg-[#FFFFFF]">
+<header class="">
+    <nav class="relative flex items-center justify-between max-w-7xl mx-auto px-6 py-4">
+      <div class="flex items-center z-10">
+        <img src="./assests/logo.png" alt="">
+
+      </div>
+
+      <!-- 2. Center: Navigation Links -->
+      <!-- Absolutely positioned for perfect horizontal centering on desktop (md:) -->
+      <div class="absolute left-1/2 transform -translate-x-1/2 hidden lg:flex space-x-10 font-medium text-gray-700 z-0">
+        <a href="#" class="nav-link text-amber-900">Products</a>
+        <a href="#" class="nav-link">About us</a>
+        <a href="#" class="nav-link">Testimonial</a>
+        <a href="#" class="nav-link">Contact</a>
+      </div>
+
+      <!-- 3. Right Side: Icons and Mobile Menu Button -->
+      <div class="flex items-center space-x-6 z-10 text-gray-600">
+
+        <!-- Search Icon -->
+        <button class="p-2 rounded-full hover:bg-gray-100 transition duration-150">
+          <!-- Lucide Search Icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <!-- Add to Cart Icon (using a File icon to match the spirit of the image's second icon) -->
+        <button class="p-2 rounded-full hover:bg-gray-100 transition duration-150">
+          <!-- Lucide File Icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5">
+            <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+          </svg>
+        </button>
+
+        <!-- Mobile Menu Button (Hamburger) -->
+        <button class="lg:hidden p-2 rounded-full hover:bg-gray-100 transition duration-150" onclick="toggleMenu()">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+    </nav>
+    <div class="hero mt-20">
+      <div class="heroTxt ">
+        <h2>Enjoy Your Favorite Coffee with Ngopi</h2>
+        <p>Discover tranquility at Ngopi a sanctuary for unwinding,where your evenings are perfected with
+          relaxation and rich flavors.</p>
+        <button class="text-white ">Explore product <span><img src="./assests/ArrowDownRight.png"
+              alt=""></span></button>
+      </div>
+      <div class="heroImg flex justify-center gap-[16px] w-[1280px] px-10 py-4 mt-10">
+        <img class="w-[243.2px] h-[370px]" src="./assests/Rectangle 1.png" alt="">
+        <img src="./assests/Rectangle 2.png" alt="">
+        <img src="./assests/Rectangle 3.png" alt="">
+        <img src="./assests/Rectangle 4.png" alt="">
+        <img src="./assests/Rectangle 5.png" alt="">
+
+      </div>
+    </div>
+  </header>
+  <section class="flex justify-center items-center py-16 bg-white">
+    <div class="flex space-x-8 md:space-x-16 lg:space-x-24">
+
+      <div class="flex flex-col items-center p-0 gap-2 w-48 h-auto relative">
+        <div class="text-5xl font-semibold text-gray-800">30+</div>
+        <div class="text-base text-gray-500 font-light tracking-wide whitespace-nowrap">Coffee Variant</div>
+        <div class="absolute right-0 top-1/2 transform -translate-y-1/2 h-16 w-px bg-gray-300 hidden sm:block">
+        </div>
+      </div>
+
+      <div class="flex flex-col items-center p-0 gap-2 w-48 h-auto relative">
+        <div class="text-5xl font-semibold text-gray-800">20+</div>
+        <div class="text-base text-gray-500 font-light tracking-wide whitespace-nowrap">Meeting room</div>
+        <div class="absolute right-0 top-1/2 transform -translate-y-1/2 h-16 w-px bg-gray-300 hidden sm:block">
+        </div>
+      </div>
+
+      <div class="flex flex-col items-center p-0 gap-2 w-48 h-auto relative">
+        <div class="text-5xl font-semibold text-gray-800">25+</div>
+        <div class="text-base text-gray-500 font-light tracking-wide whitespace-nowrap">Event space</div>
+        <div class="absolute right-0 top-1/2 transform -translate-y-1/2 h-16 w-px bg-gray-300 hidden sm:block">
+        </div>
+      </div>
+
+      <div class="flex flex-col items-center p-0 gap-2 w-48 h-auto relative">
+        <div class="text-5xl font-semibold text-gray-800">40+</div>
+        <div class="text-base text-gray-500 font-light tracking-wide whitespace-nowrap">Global Achievement</div>
+      </div>
+
+    </div>
+  </section>
+  <section>
+    <div class="about">
+      <div class="heading text-center mb-10">
+        <h2 class="head">Our Products</h2>
+        <p class="headingTxt">From Top Quality Materials</p>
+      </div>
+      <div class="text-center flex justify-center p-8 min-h-32">
+        <div
+          class="flex flex-row justify-center items-start p-2.5 w-full max-w-lg h-18 bg-gray-100 rounded-full md:p-2 md:h-20 lg:w-[556px] lg:h-[72px]">
+
+          <button
+            class="flex flex-row justify-center items-center py-4 px-10 gap-2 w-44 h-14 bg-white rounded-full transition-all duration-300 shadow-md lg:w-[180px] lg:h-[56px]">
+            <span
+              class="font-normal text-xl leading-tight tracking-wide text-gray-900 opacity-100 whitespace-nowrap lg:text-xl lg:w-auto">
+              Latte
+            </span>
+          </button>
+
+          <button
+            class="flex flex-row justify-center items-center py-4 px-10 gap-2 w-44 h-14 bg-transparent rounded-full lg:w-[180px] lg:h-[56px]">
+            <span
+              class="font-normal text-xl leading-tight tracking-wide text-gray-900 opacity-50 whitespace-nowrap lg:text-xl lg:w-auto">
+              Robusta
+            </span>
+          </button>
+
+          <button
+            class="flex flex-row justify-center items-center py-4 px-10 gap-2 w-44 h-14 bg-transparent rounded-full lg:w-[180px] lg:h-[56px]">
+            <span
+              class="font-normal text-xl leading-tight tracking-wide text-gray-900 opacity-50 whitespace-nowrap lg:text-xl lg:w-auto">
+              Acabica
+            </span>
+          </button>
+        </div>
+      </div>
+      <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+          <div class="flex flex-col md:flex-row justify-center items-center md:items-start gap-6 lg:gap-8 xl:gap-6">
+
+            <div
+              class="flex flex-col items-start w-full max-w-sm md:w-[302px] h-auto bg-white rounded-xl shadow-md overflow-hidden transform transition-transform hover:scale-105">
+              <img src="./assests/product 1.png" alt="Chocolate Latte" class="w-full h-auto object-cover rounded-t-xl">
+              <div class="p-4 md:p-6 flex flex-col items-start gap-4 w-full">
+                <h3 class="text-xl font-semibold text-gray-900 leading-snug">Chocolate Latte</h3>
+                <div class="flex items-center gap-1 text-sm text-gray-600">
+                  <img src="./assests/Star 1.png" alt="">
+                  <span>4.9 (360 reviews)</span>
+                </div>
+                <p class="text-sm text-gray-500 line-clamp-3">Lorem ipsum dolor sit amet consectetur. Scelerisque urna
+                  vel sit dolor fringilla</p>
+                <div class="flex justify-between items-center w-full mt-auto pt-2">
+                  <span class="text-xl font-bold text-gray-800">$2.9</span>
+                  <button
+                    class="bg-[#6D1600] text-white rounded-lg px-4 py-2 w-20 h-10 flex items-center justify-center text-lg font-bold transition-colors hover:bg-brown-900">
+                    +
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="flex flex-col items-start w-full max-w-sm md:w-[302px] h-auto bg-white rounded-xl shadow-md overflow-hidden transform transition-transform hover:scale-105">
+              <img src="./assests/product 2.png" alt="Mocha Latte" class="w-full h-auto object-cover rounded-t-xl">
+              <div class="p-4 md:p-6 flex flex-col items-start gap-4 w-full">
+                <h3 class="text-xl font-semibold text-gray-900 leading-snug">Mocha Latte</h3>
+                <div class="flex items-center gap-1 text-sm text-gray-600">
+                  <img src="./assests/Star 1.png" alt="">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                  </path>
+                  </svg>
+                  <span>5.0 (180 reviews)</span>
+                </div>
+                <p class="text-sm text-gray-500 line-clamp-3">Lorem ipsum dolor sit amet consectetur. Scelerisque urna
+                  vel sit dolor fringilla</p>
+                <div class="flex justify-between items-center w-full mt-auto pt-2">
+                  <span class="text-xl font-bold text-gray-800">$2.7</span>
+                  <button
+                    class="bg-[#6D1600] text-white rounded-lg px-4 py-2 w-20 h-10 flex items-center justify-center text-lg font-bold transition-colors hover:bg-brown-900">
+                    +
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="flex flex-col items-start w-full max-w-sm md:w-[302px] h-auto bg-white rounded-xl shadow-md overflow-hidden transform transition-transform hover:scale-105">
+              <img src="./assests/product 3.png" alt="Coffee Latte" class="w-full h-auto object-cover rounded-t-xl">
+              <div class="p-4 md:p-6 flex flex-col items-start gap-4 w-full">
+                <h3 class="text-xl font-semibold text-gray-900 leading-snug">Coffee Latte</h3>
+                <div class="flex items-center gap-1 text-sm text-gray-600">
+                  <img src="./assests/Star 1.png" alt="">
+                  <span>4.8 (450 reviews)</span>
+                </div>
+                <p class="text-sm text-gray-500 line-clamp-3">Lorem ipsum dolor sit amet consectetur. Scelerisque urna
+                  vel sit dolor fringilla</p>
+                <div class="flex justify-between items-center w-full mt-auto pt-2">
+                  <span class="text-xl font-bold text-gray-800">$2.9</span>
+                  <button
+                    class="bg-[#6D1600] text-white rounded-lg px-4 py-2 w-20 h-10 flex items-center justify-center text-lg font-bold transition-colors hover:bg-brown-900">
+                    +
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="flex flex-col items-start w-full max-w-sm md:w-[302px] h-auto bg-white rounded-xl shadow-md overflow-hidden transform transition-transform hover:scale-105">
+              <img src="./assests/product 4.png" alt="Hazelnut Latte" class="w-full h-auto object-cover rounded-t-xl">
+              <div class="p-4 md:p-6 flex flex-col items-start gap-4 w-full">
+                <h3 class="text-xl font-semibold text-gray-900 leading-snug">Hazelnut Latte</h3>
+                <div class="flex items-center gap-1 text-sm text-gray-600">
+                  <img src="./assests/Star 1.png" alt="">
+                  <span>4.9 (390 reviews)</span>
+                </div>
+                <p class="text-sm text-gray-500 line-clamp-3">Lorem ipsum dolor sit amet consectetur. Scelerisque urna
+                  vel sit dolor fringilla</p>
+                <div class="flex justify-between items-center w-full mt-auto pt-2">
+                  <span class="text-xl font-bold text-gray-800">$2.8</span>
+                  <button
+                    class="bg-[#6D1600] text-white rounded-lg px-4 py-2 w-20 h-10 flex items-center justify-center text-lg font-bold transition-colors hover:bg-brown-900">
+                    +
+                  </button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="flex justify-center mt-8 gap-2">
+            <div class="w-3 h-3 bg-brown-800 rounded-full"></div>
+            <div class="w-3 h-3 bg-gray-300 rounded-full"></div>
+            <div class="w-3 h-3 bg-gray-300 rounded-full"></div>
+            <div class="w-3 h-3 bg-gray-300 rounded-full"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </section>
+  <section>
+    <div class="about">
+      <div class="about-heading">
+        <div class="heading text-center mb-10">
+          <h2 class="head">About us</h2>
+          <p class="headingTxt">Why we are the best</p>
+        </div>
+      </div>
+      <div class="flex flex-row justify-center items-start gap-20 w-[1280px]">
+
+        <div class="flex flex-col items-start gap-6 w-[600px] flex-1">
+
+          <p class="text-xl about_txt leading-relaxed text-[#282A3A] font-normal w-full">
+            Lorem ipsum dolor sit amet consectetur. Scelerisque urna vel sit dolor fringilla volutpat lectus amet.
+            Integer sed pretium odio lectus at malesuada sed eget nunc. Viverra malesuada viverra id vel tortor dui
+            adipiscing.
+          </p>
+
+          <p class="text-xl about_txt leading-relaxed text-[#282A3A] font-normal w-full">
+            Lorem ipsum dolor sit amet consectetur. Scelerisque urna vel sit dolor fringilla volutpat lectus amet.
+            Integer sed pretium odio lectus at malesuada sed eget nunc.
+          </p>
+
+          <p class="text-xl about_txt leading-relaxed text-[#282A3A] font-normal w-full">
+            Lorem ipsum dolor sit amet consectetur. Scelerisque urna vel sit dolor fringilla volutpat lectus amet.
+          </p>
+            <button class="text-white about_button ">Explore product <span class="ArrowDownRight"><img src="./assests/ArrowDownRight.png"alt=""></span>
+        </div>
+
+        <div class="flex flex-row justify-center items-start gap-4 relative">
+
+          <div class=" w-1/2 h-full overflow-hidden z-10">
+            <img
+              src="./assests/about1.png"
+              alt="Coffee being tamped into a portafilter"
+              class="w-full h-full mt-[50px] ">
+          </div>
+
+          <div class="relative w-1/2 h-full overflow-hidden z-0 shape-right-bg">
+            <img
+              src="./assests/about2.png"
+              alt="Coffee being tamped into a portafilter"
+              class="w-full h-full pt-0">
+          </div>
+        </div>
+      </div>
+  </section>
+  <section class=" Testimonial mt-[80px] mb-[80px] max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col items-center mb-12 gap-2">
+            <span class="text-[20px] opacity-56 test-heading">Testimonial</span>
+            <h2 class="test-detail">What our buyers say</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+            
+            <div class="flex flex-col gap-6">
+                <div class="flex items-center gap-4">
+                    <img src="./assests/buyer1.jpg" alt="Michael Wong" class="w-[100px] h-[100px] rounded-full object-cover">
+                    <div class="flex flex-col gap-1">
+                        <h3 class="font-semibold text-[20px] text-neutral-black leading-[120%]">Michael Wong</h3>
+                        <div class="flex text-[#FFB31F]">
+                            <span class="text-xl">★★★★★</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-[20px] leading-[140%] text-neutral-black">
+                    Lorem ipsum dolor sit amet consectetur. Scelerisque urna vel sit dolor fringilla volutpat lectus amet. Integer sed pretium odio lectus at malesuada sed eget nunc. Viverra malesuada viverra id vel tortor dui adipiscing.
+                </p>
+            </div>
+
+            <div class="flex flex-col gap-6">
+                <div class="flex items-center gap-4">
+                    <img src="./assests/buyer2.jpg" alt="Avril Song" class="w-[100px] h-[100px] rounded-full object-cover">
+                    <div class="flex flex-col gap-1">
+                        <h3 class="font-semibold text-[20px] text-neutral-black leading-[120%]">Avril Song</h3>
+                        <div class="flex">
+                            <span class="text-[#FFB31F] text-xl">★★★★</span>
+                            <span class="text-gray-300 text-xl">★</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-[20px] leading-[140%] text-neutral-black">
+                    Lorem ipsum dolor sit amet consectetur. Scelerisque urna vel sit dolor fringilla volutpat lectus amet. Integer sed pretium odio lectus at malesuada sed eget nunc.
+                </p>
+            </div>
+
+            <div class="flex flex-col gap-6">
+                <div class="flex items-center gap-4">
+                    <img src="./assests/buyer3.jpg" alt="Jeanne Wood" class="w-[100px] h-[100px] rounded-full object-cover">
+                    <div class="flex flex-col gap-1">
+                        <h3 class="font-semibold text-[20px] text-neutral-black leading-[120%]">Jeanne Wood</h3>
+                        <div class="flex">
+                            <span class="text-[#FFB31F] text-xl">★★★★</span>
+                            <span class="text-gray-300 text-xl">★</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-[20px] leading-[140%] text-neutral-black">
+                    Lorem ipsum dolor sit amet consectetur. Scelerisque urna vel sit dolor fringilla volutpat lectus amet. Integer sed pretium odio lectus at malesuada sed eget nunc. Viverra malesuada viverra id vel tortor dui adipiscing.
+                </p>
+            </div>
+        </div>
+
+        <div class="flex justify-center gap-2 mt-12">
+            <span class="w-2.5 h-2.5 rounded-full bg-[#7B2218]"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-gray-300"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-gray-300"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-gray-300"></span>
+        </div>
+    </section>
+
+  <section class=" blog mt-[80px] mb-[80px] max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col items-center mb-12 gap-2">
+            <span class="text-[20px] opacity-56 blog-heading">Blog</span>
+            <h2 class="blog-detail">Read our articles</h2>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <div class="bg-white p-4 rounded-[32px] border border-gray-100 shadow-sm flex flex-col">
+                <div class="relative h-64 overflow-hidden rounded-bl-[80px] rounded-tr-[80px] rounded-tl-lg rounded-br-lg">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&q=80&w=800" alt="Cafe" class="w-full h-full object-cover">
+                </div>
+                
+                <div class="mt-6 px-2 flex flex-col flex-grow">
+                    <div class="flex items-center justify-between text-xs text-gray-500 mb-4">
+                        <span class="flex items-center gap-1">
+                            <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                            John Doe
+                        </span>
+                        <span class="flex items-center gap-1">
+                            <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10z"/></svg>
+                            Feb 23, 2024
+                        </span>
+                    </div>
+                    
+                    <h3 class="text-xl font-semibold text-gray-800 leading-tight mb-6">
+                        Lorem ipsum dolor sit amet consectetur. Est tempor morbi pellentesque.
+                    </h3>
+                    
+                    <a href="#" class="mt-auto self-end flex items-center gap-1 text-sm text-gray-600 hover:text-gray-900 transition-colors">
+                        View details 
+                        <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="bg-white p-4 rounded-[32px] border border-gray-100 shadow-sm flex flex-col">
+                <div class="relative h-64 overflow-hidden rounded-bl-[80px] rounded-tr-[80px] rounded-tl-lg rounded-br-lg">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=800" alt="Restaurant" class="w-full h-full object-cover">
+                </div>
+                <div class="mt-6 px-2 flex flex-col flex-grow">
+                    <div class="flex items-center justify-between text-xs text-gray-500 mb-4">
+                        <span class="flex items-center gap-1">John Doe</span>
+                        <span class="flex items-center gap-1">Feb 23, 2024</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 leading-tight mb-6">
+                        Lorem ipsum dolor sit amet consectetur. Est tempor morbi pellentesque.
+                    </h3>
+                    <a href="#" class="mt-auto self-end flex items-center gap-1 text-sm text-gray-600 hover:text-gray-900">
+                        View details <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="bg-white p-4 rounded-[32px] border border-gray-100 shadow-sm flex flex-col">
+                <div class="relative h-64 overflow-hidden rounded-bl-[80px] rounded-tr-[80px] rounded-tl-lg rounded-br-lg">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&q=80&w=800" alt="Coffee" class="w-full h-full object-cover">
+                </div>
+                <div class="mt-6 px-2 flex flex-col flex-grow">
+                    <div class="flex items-center justify-between text-xs text-gray-500 mb-4">
+                        <span class="flex items-center gap-1">John Doe</span>
+                        <span class="flex items-center gap-1">Feb 23, 2024</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 leading-tight mb-6">
+                        Lorem ipsum dolor sit amet consectetur. Est tempor morbi pellentesque.
+                    </h3>
+                    <a href="#" class="mt-auto self-end flex items-center gap-1 text-sm text-gray-600 hover:text-gray-900">
+                        View details <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-16 flex justify-center">
+            <button class="bg-[#601900] text-white px-10 py-4 rounded-full rounded-tr-none flex items-center gap-3 font-playfair text-lg hover:bg-[#4a1300] transition-all">
+                READ MORE
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                </svg>
+            </button>
+        </div>
+    </div>
+  </section>      
+</div>
+  
+  <footer class="bg-[#282A3A] text-white py-16 px-6 md:px-12 lg:px-24">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                
+                <div class="space-y-6">
+                    <div class="flex items-center gap-2">
+                        <div class="w-8 h-8 bg-white rounded-full flex items-center justify-center">
+                            <div class="w-6 h-6 border-2 border-[#282A3E] rounded-full relative">
+                                <div class="absolute inset-0 flex items-center justify-center">
+                                    <div class="w-px h-full bg-[#282A3E]"></div>
+                                    <div class="h-px w-full bg-[#282A3E]"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="text-2xl font-bold tracking-wide">Ngopi</span>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed max-w-xs">
+                        Discover tranquility at Ngopi, a sanctuary for unwinding, where your evenings are perfected with relaxation and rich flavors.
+                    </p>
+                    <div class="text-sm space-y-1">
+                        <p class="text-gray-300">hello@ngopi.com</p>
+                        <p class="text-gray-300">Phone : +01 23456789</p>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-serif-header text-xl mb-6">Quick Links</h4>
+                    <ul class="space-y-4 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">Services</a></li>
+                        <li><a href="#" class="hover:text-white transition">Portfolio</a></li>
+                        <li><a href="#" class="hover:text-white transition">About us</a></li>
+                        <li><a href="#" class="hover:text-white transition">Testimonial</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-serif-header text-xl mb-6">Resources</h4>
+                    <ul class="space-y-4 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">Support</a></li>
+                        <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-serif-header text-xl mb-6">Social Media</h4>
+                    <div class="flex gap-3">
+                        <a href="#" class="w-10 h-10 bg-white/10 flex items-center justify-center rounded hover:bg-white/20 transition">
+                            <span class="text-xs">FB</span>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-white/10 flex items-center justify-center rounded hover:bg-white/20 transition">
+                            <span class="text-xs">TW</span>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-white/10 flex items-center justify-center rounded hover:bg-white/20 transition">
+                            <span class="text-xs">IG</span>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-white/10 flex items-center justify-center rounded hover:bg-white/20 transition">
+                            <span class="text-xs">IN</span>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-white/10 flex items-center justify-center rounded hover:bg-white/20 transition">
+                            <span class="text-xs">YT</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-8 border-t border-gray-700">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+                    <h4 class="font-serif-header text-2xl">Subscribe</h4>
+                    
+                    <div class="relative w-full max-w-2xl">
+                        <div class="flex items-center input-dark rounded-xl p-1 px-4 border border-gray-600">
+                            <svg class="w-5 h-5 text-gray-400 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            <input type="email" placeholder="name@domain.com" class="bg-transparent w-full py-3 text-sm focus:outline-none text-white placeholder-gray-500">
+                            <button class="bg-white text-[#282A3E] font-semibold px-8 py-2 rounded-lg hover:bg-gray-200 transition">
+                                Send
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
